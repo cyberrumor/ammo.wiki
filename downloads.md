@@ -1,3 +1,5 @@
+## Installing with ammo
+
 Ammo finds archives from your ~/Downloads folders, and displays them in the topmost list. If ammo looks like this:
 ```
  index | Download
@@ -41,4 +43,11 @@ Installing mods will also cause them to appear in ammo's second list, the mods l
 [1]     [False]     address_library
 [2]     [False]     skse64_2_02_04
 [3]     [False]     standard_lighting_templates
+```
+
+## Installing manually for use with ammo
+If you need to manually make ammo aware of a mod (for example, if 7z can't extract the archive but you've extracted it with another tool
+and now have an unmanaged mod folder), you can simply copy your mod's folder to `$HOME/.local/share/ammo/Skyrim\ Special\ Edition/mods`, then run
+```
+Skyrim Special Edition >_: refresh
 ```
