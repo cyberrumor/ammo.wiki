@@ -14,7 +14,7 @@ game folder name, wine prefix path, and executable name.
  index | Activated | Plugin name
 -------|-----------|------------
 
-Skyrim Special Edition >_: install mod 0
+Skyrim Special Edition >_: install 0
 ```
 Commit changes:
 ```
