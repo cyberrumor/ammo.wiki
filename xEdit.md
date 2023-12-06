@@ -1,7 +1,7 @@
 We'll use SSEEdit in these examples, but the process is the same for other xEdit distributions, requiring only changes to the
 game folder name, wine prefix path, and executable name.
 
-## Install script extender
+## Install xEdit
 
 ```
  index | Download
