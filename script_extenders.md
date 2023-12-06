@@ -41,7 +41,7 @@ Skyrim Special Edition >_: activate mod 0
 
 ## Commit changes
 ```
-Skyrim Special Edition >_: commit
+Skyrim Special Edition >*: commit
 ```
 
 ## Backup your original launcher
@@ -75,7 +75,7 @@ Skyrim Special Edition >_: deactivate mod 0
 
 ## Commit changes
 ```
-Skyrim Special Edition >_: commit
+Skyrim Special Edition >*: commit
 ```
 
 ## Restore original game launcher
