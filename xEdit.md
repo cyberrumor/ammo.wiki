@@ -18,7 +18,7 @@ Skyrim Special Edition >_: install 0
 ```
 Commit changes:
 ```
-Skyrim Special Edition >_: commit
+Skyrim Special Edition >*: commit
 ```
 ## Make a script for it
 In `/usr/local/bin/sseedit`:
