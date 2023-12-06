@@ -1,4 +1,3 @@
-# Managing Mods and Plugins
 Mods have an independent load order from plugins, so they are displayed in separate lists. The center column will display `False` when
 a component will not be loaded by the game, `True` when a component will be loaded by the game. The index represents the load order.
 Higher numbers win file conflicts.
@@ -100,7 +99,7 @@ When you're done making changes, make sure to run `commit` to apply the configur
 Skyrim Special Edition >*: commit
 ```
 
-# Rename
+## Rename
 Mods and Downloads both support renaming.
 For mods:
 ```
@@ -136,7 +135,7 @@ results in:
 [0]     light_limit_fix.7z
 ```
 
-# Delete
+## Delete
 Mods and downloads can be deleted with the `delete` command:
 For downloads:
 ```
