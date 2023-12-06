@@ -6,3 +6,4 @@ Welcome to the ammo wiki!
 - [how to de/activate mods and plugins, change load order](https://github.com/cyberrumor/ammo/wiki/managing_components)
 - [how to configure fomods](https://github.com/cyberrumor/ammo/wiki/fomods)
 - [how to use script extenders](https://github.com/cyberrumor/ammo/wiki/script_extenders)
+- [how to use xEdit](https://github.com/cyberrumor/ammo/wiki/xEdit)
