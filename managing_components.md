@@ -157,3 +157,8 @@ For mods:
 
 Skyrim Special Edition >_: delete mod 4
 ```
+
+Note that the delete command supports deleting all visible components with the `all` keyword:
+```
+Skyrim Special Edition >_: delete download all
+```
