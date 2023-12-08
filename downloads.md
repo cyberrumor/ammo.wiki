@@ -1,6 +1,10 @@
 ## Installing with ammo
 
-Ammo finds archives from your ~/Downloads folders, and displays them in the topmost list. If ammo looks like this:
+Ammo finds archives from your ~/Downloads folders, and displays them in the topmost list. This means you can simply use your
+web browser to download mods. On the Nexus, you would use the "Manual Download" button, not the "Mod Manager Download" button.
+If prompted, save mods to ~/Downloads.
+
+If ammo looks like this:
 ```
  index | Download
 -------|---------
