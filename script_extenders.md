@@ -58,6 +58,8 @@ cp skse64_loader.exe SkyrimSELauncher.exe
 
 You can now launch skse through steam.
 
+Note that any time you validate your game files, you will have to repeat copying skse64_loader.exe to SkyrimSELauncher.exe.
+
 # Uninstalling
 If you installed via the method outlined above, you can uninstall SKSE like this.
 
