@@ -136,7 +136,7 @@ results in:
 ```
 
 ## Delete
-Mods and downloads can be deleted with the `delete` command:
+Mods, downloads and plugins can be deleted with the `delete` command:
 For downloads:
 ```
  index | Download
@@ -162,3 +162,5 @@ Note that the delete command supports deleting all visible components with the `
 ```
 Skyrim Special Edition >_: delete download all
 ```
+
+Deleting a plugin will remove files that provide that plugin from the source files of all active mods, not just the conflict winning mod.
