@@ -2,6 +2,10 @@ Mods have an independent load order from plugins, so they are displayed in separ
 a component will not be loaded by the game, `True` when a component will be loaded by the game. The index represents the load order.
 Higher numbers win file conflicts.
 
+If a mod's name is prefixed with an asterisk, it means that mod contains files that are also provided by another enabled mod.
+
+If a plugin's name is prefixed with an asterisk, it means that plugin is provided by multiple mods.
+
 ## Activating / Deactivating
 You can activate individual mods with the `activate mod <index>` command.
 For example, to activate standard_lighting_templates:
