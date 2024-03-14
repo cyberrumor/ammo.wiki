@@ -57,7 +57,8 @@ rmdir --ignore-fail-on-non-empty ~/.local/share/ammo/Skyrim\ Special\ Edition/mo
 - Launch `sselodgen` from a bash shell.
 
 # Nifskope
-- Install Nifskope with ammo then rename the tool to `nifskope`. Create a file `/usr/local/bin/nifskope` with the following contents:
+- Install Nifskope with ammo then rename the tool to `nifskope`.
+- Create a file `/usr/local/bin/nifskope` with the following contents:
 ```
 #!/bin/bash
 
