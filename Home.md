@@ -6,4 +6,4 @@ Welcome to the ammo wiki!
 - [how to de/activate mods and plugins, change load order](https://github.com/cyberrumor/ammo/wiki/managing_components)
 - [how to configure fomods](https://github.com/cyberrumor/ammo/wiki/fomods)
 - [how to use script extenders](https://github.com/cyberrumor/ammo/wiki/script_extenders)
-- [External tools](https://github.com/cyberrumor/ammo/wiki/external_tools)
+- [how to use external tools](https://github.com/cyberrumor/ammo/wiki/external_tools)
