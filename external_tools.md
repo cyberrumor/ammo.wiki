@@ -85,7 +85,11 @@ rmdir --ignore-fail-on-non-empty ~/.local/share/ammo/Skyrim\ Special\ Edition/mo
 ```
 - Make it executable with `sudo chmod +x /usr/local/bin/dyndolod`.
 - Launch `dyndolod` from a bash shell.
-- If you get range check errors, try disabling all other DLL mods, use DynDOLOD's advanced wizard, and generate one worldspace at a time.
+- If you get range check errors:
+  - At the error window, click 'ok' instead of 'exit'. Now at the bottom left of dyndolod, click 'restart'. It will prompt if you want to update the existing plugin. You do. Then try again, and it should work. 
+  - try disabling all other DLL mods
+  - use DynDOLOD's advanced wizard
+  - generate one worldspace at a time
 ## texgen
 - Create a file `/usr/local/bin/texgen` with the following contents:
 ```
