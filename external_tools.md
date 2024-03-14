@@ -5,7 +5,9 @@ Here's some examples of launch scripts for tools. I personally store mine in `/u
 Most importantly, tools that allow you to specify an output folder should conventionally output to `$HOME/.local/share/ammo/Skyrim\ Special\ Edition/mods/overwrite` so you don't have to manually copy output back into ammo.
 
 # SSEEdit
-- Install SSEEdit with ammo then rename the tool to `sseedit`. Now create `/usr/local/bin/sseedit` with the following contents:
+- Install SSEEdit with ammo then rename the tool to `sseedit`. 
+## sseedit
+- Create `/usr/local/bin/sseedit` with the following contents:
 ```
 #!/bin/bash
 
@@ -20,6 +22,22 @@ rmdir --ignore-fail-on-non-empty ~/.local/share/ammo/Skyrim\ Special\ Edition/mo
 ```
 - Make it executable with `sudo chmod +x /usr/local/bin/sseedit`.
 - Launch `sseedit` from a bash shell.
+## quickautoclean
+- Create a file `/usr/local/bin/quickautoclean` with the following contents:
+```
+#!/bin/bash
+
+# Create a mod folder called "overwrite"
+mkdir -p $HOME/.local/share/ammo/Skyrim\ Special\ Edition/mods/overwrite
+
+# Launch sseedit set to output to the "overwrite" mod
+WINEPREFIX=$HOME/.steam/steam/steamapps/compatdata/489830/pfx wine $HOME/.local/share/ammo/Skyrim\ Special\ Edition/tools/sseedit/SSEEditQuickAutoClean.exe -sse -o:$HOME/.local/share/ammo/Skyrim\ Special\ Edition/mods/overwrite -I:$HOME/.steam/steam/steamapps/compatdata/489830/pfx/drive_c/users/steamuser/Documents/My\ Games/Skyrim\ Special\ Edition/Skyrim.ini
+
+# If the "overwrite" mod is an empty folder, delete it.
+rmdir --ignore-fail-on-non-empty ~/.local/share/ammo/Skyrim\ Special\ Edition/mods/overwrite
+```
+- Make it executable with `sudo chmod +x /usr/local/bin/quickautoclean`.
+- Launch `quickautoclean` from a bash shell.
 
 # SSELODGen
 - Install SSELODGen with ammo then rename the tool to `sselodgen`. Then create `/usr/local/bin/sselodgen` with the following contents:
