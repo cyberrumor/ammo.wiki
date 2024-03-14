@@ -3,7 +3,7 @@ From ammo, type in `tools` to enter the tools organizer. This works much the sam
 Here's some examples of launch scripts for tools. I personally store mine in `/usr/local/bin` but anywhere in your PATH will do.
 
 # SSEEdit
-- Install SSEEdit with ammo then rename the tool to `sseedit`.
+- Install SSEEdit with ammo then rename the tool to `sseedit`. Now create `/usr/local/bin/sseedit` with the following contents:
 ```
 #!/bin/bash
 
@@ -16,9 +16,10 @@ WINEPREFIX=$HOME/.steam/steam/steamapps/compatdata/489830/pfx wine $HOME/.local/
 # If the "overwrite" mod is an empty folder, delete it.
 rmdir --ignore-fail-on-non-empty ~/.local/share/ammo/Skyrim\ Special\ Edition/mods/overwrite
 ```
+Then run `sudo chmod +x /usr/local/bin/sseedit`. Now to launch sseedit, simply run `sseedit` from terminal (not from ammo).
 
 # SSELODGen
-- Install SSELODGen with ammo then rename the tool to `sselodgen`.
+- Install SSELODGen with ammo then rename the tool to `sselodgen`. Then create `/usr/local/bin/sselodgen` with the following contents:
 ```
 #!/bin/bash
 
@@ -31,6 +32,7 @@ WINEPREFIX=$HOME/.steam/steam/steamapps/compatdata/489830/pfx wine $HOME/.local/
 # If the "overwrite" mod is an empty folder, delete it.
 rmdir --ignore-fail-on-non-empty ~/.local/share/ammo/Skyrim\ Special\ Edition/mods/overwrite
 ```
+Make it executable with `sudo chmod +x /usr/local/bin/sselodgen`. To launch it, simply run `sselodgen` from terminal (not from ammo).
 
 # Nifskope
 - Install Nifskope with ammo then rename the tool to `nifskope`
