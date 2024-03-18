@@ -55,6 +55,7 @@ rmdir --ignore-fail-on-non-empty ~/.local/share/ammo/Skyrim\ Special\ Edition/mo
 ```
 - Make it executable with `sudo chmod +x /usr/local/bin/sselodgen`.
 - Launch `sselodgen` from a bash shell.
+- If you get errors about not being able to create a file, manually `mkdir` the path leading up to that file within your game's wine prefix.
 
 # Nifskope
 - Install Nifskope with ammo then rename the tool to `nifskope`.
