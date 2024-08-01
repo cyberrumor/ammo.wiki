@@ -81,7 +81,11 @@ Skyrim Special Edition >*: commit
 ```
 
 ## Restore original game launcher
+
+If you ever want to uninstall SKSE, you can restore the original
+game launcher from the copy.
 ```
 cd ~/.local/share/Steam/steamapps/common/Skyrim\ Special\ Edition
+unlink SkyrimSELauncher.exe
 mv SkyrimSELauncher.exe.bak SkyrimSELauncher.exe
 ```
