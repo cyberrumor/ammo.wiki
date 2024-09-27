@@ -1,6 +1,5 @@
 Welcome to the ammo wiki!
 
-- [installing and updating ammo](https://github.com/cyberrumor/ammo/wiki/installation)
 - [choose a game to manage](https://github.com/cyberrumor/ammo/wiki/game_selection)
 - [how to install mods](https://github.com/cyberrumor/ammo/wiki/downloads)
 - [how to de/activate mods and plugins, change load order](https://github.com/cyberrumor/ammo/wiki/managing_components)
