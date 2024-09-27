@@ -3,8 +3,8 @@
 Ammo loosely follows the model/view/controller pattern, though the model is
 represented as class attributes of the controller.
 On startup, ammo scans the game directory and mod directory to discover
-which mods are configured. It reads the game's plugins.txt to discover plugin
-load order, and ~/.local/share/ammo/<game>/ammo.conf to discover mod load order.
+which mods are configured. It reads the game's `plugins.txt` to discover plugin
+load order, and `~/.local/share/ammo/<game>/ammo.conf` to discover mod load order.
 This data is populated into attributes for a class known as a controller. Those
 attributes represent the model, and the methods of the controller manipulate it.
 
@@ -18,13 +18,14 @@ This could be something like changing the mod load order, deactivating a plugin,
 etc. These changes are in-memory and do not persist until a user executes a command
 dedicated to persisting that temporary state (historically `commit`) into storage.
 
-This persistence is achieved through writing ammo.conf, plugins.txt, and creating
+This persistence is achieved through writing `ammo.conf`, `plugins.txt`, and creating
 symlinks in the game directory that point to the mod files.
 
 This separation of responsibilities allows the view class to be recycled for any
 sort of interactive CLI that is necessary to expose, and has the minimum viable
-amount of abstraction. It also allows easily testing the controller without
-requiring cumbersome stdin/stdout tests.
+amount of abstraction. It allows an interface session for a controller to be
+nested within the interface session of another controller. It also allows
+easily testing the controller without requiring cumbersome stdin/stdout tests.
 
 Ammo installs mods as symlinks because they're fast to manipulate and they
 provide advantages over using a database. In the case of ammo, the database
@@ -45,7 +46,7 @@ Ammo is not a download manager or a game launcher, and does not integrate with
 external tools. Rather, external tools are able to be used in conjunction with
 ammo without requiring that integration. Tools like LOOT can simply run in-place.
 Tools like xedit can simply set their output folder to
-~/.local/share/ammo/<game>/mods/overwrite.
+`~/.local/share/ammo/<game>/mods/overwrite`.
 
 
 # Contributing
