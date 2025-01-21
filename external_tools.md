@@ -88,7 +88,8 @@ rmdir --ignore-fail-on-non-empty ~/.local/share/ammo/Skyrim\ Special\ Edition/mo
 ```
 - Make it executable with `sudo chmod +x /usr/local/bin/dyndolod`.
 - Launch `dyndolod` from a bash shell.
-- Dyndolod requires wine version 9 or greater or it will error when trying to call texgen.exe.
+- DynDOLOD requires proton version 9 or greater or it will error when trying to call texgen.exe.
+- DynDOLOD crashes unless you use dxt5 compression when you run texgen.
 
 ## texgen
 - Create a file `/usr/local/bin/texgen` with the following contents:
