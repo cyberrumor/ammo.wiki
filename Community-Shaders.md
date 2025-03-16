@@ -6,7 +6,7 @@ To get [Community Shaders](https://www.nexusmods.com/skyrimspecialedition/mods/8
 - Install protontricks via pipx: `pipx install protontricks`
 - Install d3dcompiler_47.dll via protontricks: `protontricks 489830 d3dcompiler_47`
 - Download [vc_redist.x64.exe](https://aka.ms/vs/17/release/vc_redist.x64.exe)
-- Execute that installer with `protontricks-launch --appid 489830 ~/Downloads/vc_redist.x64.exe`
+- Execute that installer with `protontricks-launch --appid 489830 ~/Downloads/VC_redist.x64.exe`
 - Install Community Shaders and all the dependencies listed on the nexus via a mod organizer
 - Rename `SkyrimSELauncher.exe` to `SkyrimSELauncher.exe.bak`
 - Rename `skse64_loader.exe` loader to `SkyrimSELauncher.exe`
