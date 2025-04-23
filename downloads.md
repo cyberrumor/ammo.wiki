@@ -39,7 +39,7 @@ Skyrim Special Edition >_: install all
 ```
 
 As mods are installed, they will be extracted to the directory `$HOME/.local/share/ammo/Skyrim\ Special\ Edition/mods`.
-Installing mods will also cause them to appear in ammo's second list, the mods list:
+Installing mods will also cause them to appear in ammo's modlist:
 ```
  index | Activated | Mod name
 -------|-----------|------------
