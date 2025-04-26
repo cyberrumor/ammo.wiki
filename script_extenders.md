@@ -1,12 +1,13 @@
-Ammo has special logic which ensures files are installed to the correct place even when the mod is packaged without file location information. For example, some mods contain the folders leading up to the final file location, like "Data/my_plugin.esp". Some mods aren't, and might look like "my_plugin.esp". This is true for plugin files, .dll files, .pak files, and more.
+Ammo has special logic which ensures files are installed to the correct place even if a mod is packaged without file location information.
 
-Because of this logic, ammo is capable of correctly installing mods even if the mod explicitly states it can't be installed with a mod organizer. For example, [SSE Engine Fixes](https://www.nexusmods.com/skyrimspecialedition/mods/17230) claims the "Part 2" mod must be installed manually. Although their instructions may hold true for poorly written mod organizers like Vortex, ammo is perfectly capable of contending with these mods.
+Because of this logic, ammo is capable of managing mods even if the mod explicitly states it can't be installed with a mod organizer. For example, [SSE Engine Fixes](https://www.nexusmods.com/skyrimspecialedition/mods/17230) claims the "Part 2" download must be installed manually. Although their instructions may hold true for poorly written mod organizers like Vortex, ammo is perfectly capable of contending with these mods.
 
-This also means ammo can be used to install and manage script extenders. When managing script extenders with Ammo, the basic steps are:
+This also means ammo can be used to install and manage script extenders. When managing script extenders with ammo, the basic steps are:
 
-1. Download the script extender, then install, activate, and commit with ammo.
-2. Set the correct launch options in Steam.
-3. Launch the game through Steam.
+1. Launch the vanilla game through Steam at least once before installing a script extender.
+2. Download a script extender then install, activate, and commit with ammo.
+3. Set launch options in Steam listed below. These options will make Steam execute the script extender instead of the normal game launcher.
+4. Launch the game through Steam via the "Play" button.
 
 The following sections list the correct launch options.
 
