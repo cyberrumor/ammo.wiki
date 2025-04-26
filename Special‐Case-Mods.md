@@ -28,13 +28,15 @@ To install Script Extenders with ammo:
 
 Then, configure Steam to launch the Script Extender via setting the launch options below.
 
-### SKSE - Skyrim Special Edition Script Extender
+### Launch Options
+
+#### SKSE - Skyrim Special Edition Script Extender
 
 ```
 eval $( echo "%command%" | sed 's+SkyrimSELauncher.exe+/skse64_loader.exe+g' )
 ```
 
-### OBSE - Oblivion Remastered Script Extender
+#### OBSE - Oblivion Remastered Script Extender
 
 ```
 eval $( echo "%command%" | sed 's+OblivionRemastered.exe+/OblivionRemastered/Binaries/Win64/obse64_loader.exe+g' )
