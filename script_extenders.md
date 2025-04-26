@@ -16,7 +16,7 @@ The following sections list the correct launch options.
 eval $( echo "%command%" | sed 's+SkyrimSELauncher.exe+/skse64_loader.exe+g' )
 ```
 
-## OBSE
+## OBSE - Oblivion Remastered Script Extender
 
 ```
 eval $( echo "%command%" | sed 's+OblivionRemastered.exe+/OblivionRemastered/Binaries/Win64/obse64_loader.exe+g' )
