@@ -1,98 +1,22 @@
-Due to the way ammo works, you can install just about any mod with it, even if the mod says it can't be installed with a mod organizer.
-This includes script extenders like skse, mods that typically go above the data folder like sse_engine_fixes, sseedit, etc. Since ammo isn't
-responsible for launching your game, you have to take these manual steps when using script extenders so steam will launch your game correctly.
-We'll use Skyrim Special Edition in this example.
+Ammo has special logic which ensures files are installed to the correct place even when the mod is packaged without file location information. For example, some mods contain the folders leading up to the final file location, like "Data/my_plugin.esp". Some mods aren't, and might look like "my_plugin.esp". This is true for plugin files, .dll files, .pak files, and more.
 
-# Installing
+Because of this logic, ammo is capable of correctly installing mods even if the mod explicitly states it can't be installed with a mod organizer. For example, [SSE Engine Fixes](https://www.nexusmods.com/skyrimspecialedition/mods/17230) claims the "Part 2" mod must be installed manually. Although their instructions may hold true for poorly written mod organizers like Vortex, ammo is perfectly capable of contending with these mods.
 
-## Get skse
-- Download SKSE from https://skse.silverlock.org/
+This also means ammo can be used to install and manage script extenders. When managing script extenders with Ammo, the basic steps are:
 
-## Launch your game
-You must run the default SkyrimSELauncher.exe at least once before installing SKSE or you won't have proper files created like your inis.
-Just run the game normally through steam, proceed through the launcher, hit play, then exit the game at the main menu.
+1. Download the script extender, then install, activate, and commit with ammo.
+2. Set the correct launch options in Steam.
+3. Launch the game through Steam.
 
-## Install skse
+The following sections list the correct launch options.
+
+## SKSE - Skyrim Special Edition Script Extender
+
 ```
- index | Download
--------|---------
-[0]     skse64_2_02_04.7z
-
- index | Activated | Mod name
--------|-----------|------------
-
- index | Activated | Plugin name
--------|-----------|------------
-
-Skyrim Special Edition >_: install 0
-```
-
-## Activate skse
-```
- index | Activated | Mod name
--------|-----------|------------
-[0]     [False]     skse64_2_02_04
-
- index | Activated | Plugin name
--------|-----------|------------
-
-Skyrim Special Edition >_: activate mod 0
-```
-
-## Commit changes
-```
-Skyrim Special Edition >*: commit
-```
-
-## Backup your original launcher
-```bash
-cd ~/.local/share/Steam/steamapps/common/Skyrim\ Special\ Edition
-cp SkyrimSELauncher.exe SkyrimSELauncher.exe.bak
-```
-
-## Replace game launcher with skse
-```bash
-cd ~/.loal/share/Steam/steamapps/common/Skyrim\ Special\ Edition
-cp skse64_loader.exe SkyrimSELauncher.exe
-```
-
-You can now launch skse through steam.
-
-Note that any time you validate your game files, you will have to repeat copying skse64_loader.exe to SkyrimSELauncher.exe.
-
-# Uninstalling
-If you installed via the method outlined above, you can uninstall SKSE like this.
-
-## Deactivate skse
-```
- index | Activated | Mod name
--------|-----------|------------
-[0]     [True]      skse64_2_02_04
-
- index | Activated | Plugin name
--------|-----------|------------
-
-Skyrim Special Edition >_: deactivate mod 0
-```
-
-## Commit changes
-```
-Skyrim Special Edition >*: commit
-```
-
-## Restore original game launcher
-
-If you ever want to uninstall SKSE, you can restore the original
-game launcher from the copy.
-```
-cd ~/.local/share/Steam/steamapps/common/Skyrim\ Special\ Edition
-unlink SkyrimSELauncher.exe
-mv SkyrimSELauncher.exe.bak SkyrimSELauncher.exe
+eval $( echo "%command%" | sed 's+SkyrimSELauncher.exe+/skse64_loader.exe+g' )
 ```
 
 ## OBSE
-
-For Oblivion Remastered Script Extender, the renaming trick won't work. Instead, install it through ammo normally, then set this launch option in Steam:
 
 ```
 eval $( echo "%command%" | sed 's+OblivionRemastered.exe+/OblivionRemastered/Binaries/Win64/obse64_loader.exe+g' )
