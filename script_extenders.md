@@ -1,15 +1,28 @@
-Ammo has special logic which ensures files are installed to the correct place even if a mod is packaged without file location information.
+# Script Extenders
 
-Because of this logic, ammo is capable of managing mods even if the mod explicitly states it can't be installed with a mod organizer. For example, [SSE Engine Fixes](https://www.nexusmods.com/skyrimspecialedition/mods/17230) claims the "Part 2" download must be installed manually. Although their instructions may hold true for poorly written mod organizers like Vortex, ammo is perfectly capable of contending with these mods.
+This page describes how to use Script Extenders with Ammo, and provides context on why ammo solves the problems presented by Script Extenders the way that it does.
 
-This also means ammo can be used to install and manage script extenders. When managing script extenders with ammo, the basic steps are:
+## Compatibility
 
-1. Launch the vanilla game through Steam at least once before installing a script extender.
-2. Download a script extender then install, activate, and commit with ammo.
-3. Set launch options in Steam listed below. These options will make Steam execute the script extender instead of the normal game launcher.
-4. Launch the game through Steam via the "Play" button.
+Ammo has special logic which ensures mod files are installed to the correct locations even if that mod is packaged without file location information (which is often the case for mods which provide .dll files, like Script Extenders).
 
-The following sections list the correct launch options.
+Because of this logic, ammo is capable of managing mods even if the mod explicitly states it can't be installed with a mod manager, like the "Part 2" download from [SSE Engine Fixes](https://www.nexusmods.com/skyrimspecialedition/mods/17230); or any Script Extender.
+
+## Separation of Concerns
+
+Self respecting mod managers like ammo aren't responsible for launching games. Mod managers which do so violate _concern separation_. Mod managers should be responsible for managing mods, and game launchers should be responsible for launching games.
+
+Since Script Extenders expect to be treated as the game's main executable, overreaching mod managers have taken the approach of launching the game themselves.
+
+The correct way to solve this problem is to configure the game launcher to execute the Script Extender (instead of launching the game through the mod organizer).
+
+## How to Use Script Extenders
+
+To install Script Extenders with ammo:
+- launch the vanilla game through Steam at least once first.
+- Download the Script Extender then install, activate, and commit with ammo.
+
+Then, configure Steam to launch the Script Extender via setting the launch options below.
 
 ## SKSE - Skyrim Special Edition Script Extender
 
