@@ -89,3 +89,11 @@ cd ~/.local/share/Steam/steamapps/common/Skyrim\ Special\ Edition
 unlink SkyrimSELauncher.exe
 mv SkyrimSELauncher.exe.bak SkyrimSELauncher.exe
 ```
+
+## OBSE
+
+For Oblivion Remastered Script Extender, the renaming trick won't work. Instead, install it through ammo normally, then set this launch option in Steam:
+
+```
+"$HOME/.local/share/Steam/steamapps/common/Oblivion Remastered/OblivionRemastered/Binaries/Win64/obse64_loader.exe" --
+```
