@@ -1,15 +1,15 @@
+# Ammo's Tool Manager
+
+From ammo, type in `tools` to enter the tools manager. This works much the same as the mod manager, but tools will be installed outside of your game folder (which is a behavior that some tools, like DynDOLOD, require). Tools are associated with specific games, so if you're managing multiple games that require the same tool, that tool will need to be installed and configured once per game.
+
+# Prerequisites
+- Install protontricks via `pipx install protontricks`. Using it instead of wine ensures your tools run in the same environment as the game.
+
 # External Tools
 
 This page explains how to use ammo with external modding tools like DynDOLOD or xEdit, and provides example scripts to launch those tools.
 
 If you're happy to launch these tools via terminal, then the scripts below should be of use to you. If you prefer to launch your scripts via GUI, you will need to also create appropriate `.desktop` files in `~/.local/share/application/` which launch these scripts. Creating these .desktop files is outside the scope of this document.
-
-## Tool Manager
-
-From ammo, type in `tools` to enter the tools manager. This works much the same as the mod manager, but tools will be installed outside of your game folder (which is a behavior that some tools, like DynDOLOD, require). Tools are associated with specific games, so if you're managing multiple games that require the same tool, that tool will need to be installed and configured once per game.
-
-## Prerequisites
-- Install protontricks via `pipx install protontricks`. Using it instead of wine ensures your tools run in the same environment as the game.
 
 ## SSEEdit
 - Install SSEEdit with ammo then rename the tool to `sseedit`. 
