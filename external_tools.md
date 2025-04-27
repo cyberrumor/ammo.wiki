@@ -1,15 +1,16 @@
-From ammo, type in `tools` to enter the tools organizer. This works much the same as the mod organizer, but it won't install tools into your game folder. Order doesn't matter so there's no sorting or activating / deactivating. This simply gives you a reproducible place to store your tools so you can more easily make launch scripts and don't have to extract tools yourself.
+# External Tools
 
-Here's some examples of launch scripts for tools. I personally store mine in `/usr/local/bin` but anywhere in your PATH will do. The examples are given for Skyrim Special Edition installed via a normal Steam instance, but you can adapt these to fit any tool/game.
+From ammo, type in `tools` to enter the tools manager. This works much the same as the mod manager, but it won't install tools into your game folder. Order doesn't matter so there's no sorting or activating / deactivating. This simply gives you a reproducible place to store your tools so you can more easily make launch scripts and don't have to extract tools yourself.
+
+Here's some examples of launch scripts for tools. I personally store mine in `/usr/local/bin` but anywhere in your PATH will do. The examples are given for Skyrim Special Edition which was installed through a normal Steam instance, but you can adapt these to fit any tool/game.
 
 Most importantly, tools that allow you to specify an output folder should conventionally output to `$HOME/.local/share/ammo/Skyrim\ Special\ Edition/mods/overwrite` so you don't have to manually copy output back into ammo.
 
-# Protontricks (required)
+## Prerequisites
 - Install protontricks via `pipx install protontricks`. Using it instead of wine ensures your tools run in the same environment as the game.
 
-# SSEEdit
+## SSEEdit
 - Install SSEEdit with ammo then rename the tool to `sseedit`. 
-## sseedit
 - Create `/usr/local/bin/sseedit` with the following contents:
 ```
 #!/bin/bash
@@ -24,9 +25,8 @@ protontricks-launch --appid 489830 $HOME/.local/share/ammo/Skyrim\ Special\ Edit
 rmdir --ignore-fail-on-non-empty ~/.local/share/ammo/Skyrim\ Special\ Edition/mods/overwrite
 ```
 - Make it executable with `sudo chmod +x /usr/local/bin/sseedit`.
-- Launch `sseedit` from a bash shell.
-## quickautoclean
-- Create a file `/usr/local/bin/quickautoclean` with the following contents:
+- You can now launch `sseedit` from a bash shell.
+- For QuickAutoClean, create a file `/usr/local/bin/quickautoclean` with the following contents:
 ```
 #!/bin/bash
 
@@ -40,9 +40,9 @@ protontricks-launch --appid 489830 $HOME/.local/share/ammo/Skyrim\ Special\ Edit
 rmdir --ignore-fail-on-non-empty ~/.local/share/ammo/Skyrim\ Special\ Edition/mods/overwrite
 ```
 - Make it executable with `sudo chmod +x /usr/local/bin/quickautoclean`.
-- Launch `quickautoclean` from a bash shell.
+- You can now launch `quickautoclean` from a bash shell.
 
-# SSELODGen
+## SSELODGen
 - Install SSELODGen with ammo then rename the tool to `sselodgen`. Then create `/usr/local/bin/sselodgen` with the following contents:
 ```
 #!/bin/bash
@@ -60,7 +60,7 @@ rmdir --ignore-fail-on-non-empty ~/.local/share/ammo/Skyrim\ Special\ Edition/mo
 - Launch `sselodgen` from a bash shell.
 - If you get errors about not being able to create a file, manually `mkdir` the path leading up to that file within your game's wine prefix.
 
-# Nifskope
+## Nifskope
 - Install Nifskope with ammo then rename the tool to `nifskope`.
 - Create a file `/usr/local/bin/nifskope` with the following contents:
 ```
@@ -70,9 +70,8 @@ protontricks-launch --appid 489830 $HOME/.local/share/ammo/Skyrim\ Special\ Edit
 - Make it executable with `sudo chmod +x /usr/local/bin/nifskope`.
 - Launch `nifskope` from a bash shell.
 
-# DynDOLOD
+## DynDOLOD
 - Install DynDOLOD with ammo then rename the tool to `dyndolod`.
-## dyndolod
 - Create a file `/usr/local/bin/dyndolod` with the following contents:
 ```
 #!/bin/bash
@@ -87,12 +86,12 @@ protontricks-launch --appid 489830 $HOME/.local/share/ammo/Skyrim\ Special\ Edit
 rmdir --ignore-fail-on-non-empty ~/.local/share/ammo/Skyrim\ Special\ Edition/mods/overwrite
 ```
 - Make it executable with `sudo chmod +x /usr/local/bin/dyndolod`.
-- Launch `dyndolod` from a bash shell.
+- You can now launch `dyndolod` from a bash shell.
 - DynDOLOD requires proton version 9 or greater or it will error when trying to call texgen.exe.
 - DynDOLOD crashes unless you use dxt5 compression when you run texgen.
 - DynDOLOD requires that the Linux host has dotnet and dotnet framework installed. Get these from your package manager.
 
-## texgen
+## TexGen
 - Create a file `/usr/local/bin/texgen` with the following contents:
 ```
 #!/bin/bash
