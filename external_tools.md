@@ -72,6 +72,25 @@ protontricks-launch --appid 489830 $HOME/.local/share/ammo/Skyrim\ Special\ Edit
 - Make it executable with `sudo chmod +x /usr/local/bin/nifskope`.
 - Launch `nifskope` from a bash shell.
 
+## TexGen
+- Create a file `/usr/local/bin/texgen` with the following contents:
+```
+#!/bin/bash
+
+# Create a mod folder called "texgen_output"
+mkdir -p $HOME/.local/share/ammo/Skyrim\ Special\ Edition/mods/texgen_output
+
+# Launch texgen set to output to the "overwrite" mod
+protontricks-launch --appid 489830 $HOME/.local/share/ammo/Skyrim\ Special\ Edition/tools/dyndolod/TexGenx64.exe -SSE -o:$HOME/.local/share/ammo/Skyrim\ Special\ Edition/mods/texgen_output -I:$HOME/.steam/steam/steamapps/compatdata/489830/pfx/drive_c/users/steamuser/Documents/My\ Games/Skyrim\ Special\ Edition/Skyrim.ini -p:$HOME/.steam/steam/steamapps/compatdata/489830/pfx/drive_c/users/steamuser/AppData/Local/Skyrim\ Special\ Edition/Plugins.txt
+
+# If the "texgen_output" mod is an empty folder, delete it.
+rmdir --ignore-fail-on-non-empty ~/.local/share/ammo/Skyrim\ Special\ Edition/mods/texgen_output
+```
+- Make it executable with `sudo chmod +x /usr/local/bin/texgen`.
+- Launch `texgen` from a bash shell.
+- When you run TexGen, make sure you select DXT5 as the compression algorithm or DynDOLOD will crash with "A call to an OS function failed"
+- See [https://stepmodifications.org/forum/topic/19354-linuxproton-a-call-to-an-os-function-failed/#comment-277538](https://stepmodifications.org/forum/topic/19354-linuxproton-a-call-to-an-os-function-failed/#comment-277538)
+
 ## DynDOLOD
 - Install DynDOLOD with ammo then rename the tool to `dyndolod`.
 - Create a file `/usr/local/bin/dyndolod` with the following contents:
@@ -92,22 +111,3 @@ rmdir --ignore-fail-on-non-empty ~/.local/share/ammo/Skyrim\ Special\ Edition/mo
 - DynDOLOD requires proton version 9 or greater or it will error when trying to call texgen.exe.
 - DynDOLOD crashes unless you use dxt5 compression when you run texgen.
 - DynDOLOD requires that the Linux host has dotnet and dotnet framework installed. Get these from your package manager.
-
-## TexGen
-- Create a file `/usr/local/bin/texgen` with the following contents:
-```
-#!/bin/bash
-
-# Create a mod folder called "texgen_output"
-mkdir -p $HOME/.local/share/ammo/Skyrim\ Special\ Edition/mods/texgen_output
-
-# Launch texgen set to output to the "overwrite" mod
-protontricks-launch --appid 489830 $HOME/.local/share/ammo/Skyrim\ Special\ Edition/tools/dyndolod/TexGenx64.exe -SSE -o:$HOME/.local/share/ammo/Skyrim\ Special\ Edition/mods/texgen_output -I:$HOME/.steam/steam/steamapps/compatdata/489830/pfx/drive_c/users/steamuser/Documents/My\ Games/Skyrim\ Special\ Edition/Skyrim.ini -p:$HOME/.steam/steam/steamapps/compatdata/489830/pfx/drive_c/users/steamuser/AppData/Local/Skyrim\ Special\ Edition/Plugins.txt
-
-# If the "texgen_output" mod is an empty folder, delete it.
-rmdir --ignore-fail-on-non-empty ~/.local/share/ammo/Skyrim\ Special\ Edition/mods/texgen_output
-```
-- Make it executable with `sudo chmod +x /usr/local/bin/texgen`.
-- Launch `texgen` from a bash shell.
-- When you run TexGen, make sure you select DXT5 as the compression algorithm or DynDOLOD will crash with "A call to an OS function failed"
-- See [https://stepmodifications.org/forum/topic/19354-linuxproton-a-call-to-an-os-function-failed/#comment-277538](https://stepmodifications.org/forum/topic/19354-linuxproton-a-call-to-an-os-function-failed/#comment-277538)
