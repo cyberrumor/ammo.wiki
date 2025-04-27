@@ -1,10 +1,12 @@
 # External Tools
 
-From ammo, type in `tools` to enter the tools manager. This works much the same as the mod manager, but it won't install tools into your game folder. Order doesn't matter so there's no sorting or activating / deactivating. This simply gives you a reproducible place to store your tools so you can more easily make launch scripts and don't have to extract tools yourself.
+This page explains how to use ammo with external modding tools like DynDOLOD or xEdit, and provides example scripts to launch those tools.
 
-Here's some examples of launch scripts for tools. I personally store mine in `/usr/local/bin` but anywhere in your PATH will do. The examples are given for Skyrim Special Edition which was installed through a normal Steam instance, but you can adapt these to fit any tool/game.
+If you're happy to launch these tools via terminal, then the scripts below should be of use to you. If you prefer to launch your scripts via GUI, you will need to also create appropriate `.desktop` files in `~/.local/share/application/` which launch these scripts. Creating these .desktop files is outside the scope of this document.
 
-Most importantly, tools that allow you to specify an output folder should conventionally output to `$HOME/.local/share/ammo/Skyrim\ Special\ Edition/mods/overwrite` so you don't have to manually copy output back into ammo.
+## Tool Manager
+
+From ammo, type in `tools` to enter the tools manager. This works much the same as the mod manager, but tools will be installed outside of your game folder (which is a behavior that some tools, like DynDOLOD, require). Tools are associated with specific games, so if you're managing multiple games that require the same tool, that tool will need to be installed and configured once per game.
 
 ## Prerequisites
 - Install protontricks via `pipx install protontricks`. Using it instead of wine ensures your tools run in the same environment as the game.
@@ -47,14 +49,14 @@ rmdir --ignore-fail-on-non-empty ~/.local/share/ammo/Skyrim\ Special\ Edition/mo
 ```
 #!/bin/bash
 
-# Create a mod folder called "overwrite"
-mkdir -p $HOME/.local/share/ammo/Skyrim\ Special\ Edition/mods/overwrite
+# Create a mod folder called "lodgen_output"
+mkdir -p $HOME/.local/share/ammo/Skyrim\ Special\ Edition/mods/lodgen_output
 
-# Launch sselodgen set to output to the "overwrite" mod
-protontricks-launch --appid 489830 $HOME/.local/share/ammo/Skyrim\ Special\ Edition/tools/sselodgen/SSELODGen.exe -sse -o:$HOME/.local/share/ammo/Skyrim\ Special\ Edition/mods/overwrite -I:$HOME/.steam/steam/steamapps/compatdata/489830/pfx/drive_c/users/steamuser/Documents/My\ Games/Skyrim\ Special\ Edition/Skyrim.ini -p:$HOME/.steam/steam/steamapps/compatdata/489830/pfx/drive_c/users/steamuser/AppData/Local/Skyrim\ Special\ Edition/Plugins.txt
+# Launch sselodgen set to output to the "lodgen_output" mod
+protontricks-launch --appid 489830 $HOME/.local/share/ammo/Skyrim\ Special\ Edition/tools/sselodgen/SSELODGen.exe -sse -o:$HOME/.local/share/ammo/Skyrim\ Special\ Edition/mods/lodgen_output -I:$HOME/.steam/steam/steamapps/compatdata/489830/pfx/drive_c/users/steamuser/Documents/My\ Games/Skyrim\ Special\ Edition/Skyrim.ini -p:$HOME/.steam/steam/steamapps/compatdata/489830/pfx/drive_c/users/steamuser/AppData/Local/Skyrim\ Special\ Edition/Plugins.txt
 
-# If the "overwrite" mod is an empty folder, delete it.
-rmdir --ignore-fail-on-non-empty ~/.local/share/ammo/Skyrim\ Special\ Edition/mods/overwrite
+# If the "lodgen_output" mod is an empty folder, delete it.
+rmdir --ignore-fail-on-non-empty ~/.local/share/ammo/Skyrim\ Special\ Edition/mods/lodgen_output
 ```
 - Make it executable with `sudo chmod +x /usr/local/bin/sselodgen`.
 - Launch `sselodgen` from a bash shell.
@@ -76,14 +78,14 @@ protontricks-launch --appid 489830 $HOME/.local/share/ammo/Skyrim\ Special\ Edit
 ```
 #!/bin/bash
 
-# Create a mod folder called "overwrite"
-mkdir -p $HOME/.local/share/ammo/Skyrim\ Special\ Edition/mods/overwrite
+# Create a mod folder called "dyndolod_output"
+mkdir -p $HOME/.local/share/ammo/Skyrim\ Special\ Edition/mods/dyndolod_output
 
-# Launch dyndolod set to output to the "overwrite" mod
-protontricks-launch --appid 489830 $HOME/.local/share/ammo/Skyrim\ Special\ Edition/tools/dyndolod/DynDOLOD/DynDOLODx64.exe -SSE -o:$HOME/.local/share/ammo/Skyrim\ Special\ Edition/mods/overwrite -I:$HOME/.steam/steam/steamapps/compatdata/489830/pfx/drive_c/users/steamuser/Documents/My\ Games/Skyrim\ Special\ Edition/Skyrim.ini -d:$HOME/.steam/steam/steamapps/common/Skyrim\ Special\ Edition/Data -m:$HOME/.steam/steam/steamapps/compatdata/489830/pfx/drive_c/users/steamuser/My\ Documents/My\ Games/Skyrim\ Special\ Edition -p:$HOME/.steam/steam/steamapps/compatdata/489830/pfx/drive_c/users/steamuser/AppData/Local/Skyrim\ Special\ Edition/Plugins.txt
+# Launch dyndolod set to output to the "dyndolod_output" mod
+protontricks-launch --appid 489830 $HOME/.local/share/ammo/Skyrim\ Special\ Edition/tools/dyndolod/DynDOLOD/DynDOLODx64.exe -SSE -o:$HOME/.local/share/ammo/Skyrim\ Special\ Edition/mods/dyndolod_output -I:$HOME/.steam/steam/steamapps/compatdata/489830/pfx/drive_c/users/steamuser/Documents/My\ Games/Skyrim\ Special\ Edition/Skyrim.ini -d:$HOME/.steam/steam/steamapps/common/Skyrim\ Special\ Edition/Data -m:$HOME/.steam/steam/steamapps/compatdata/489830/pfx/drive_c/users/steamuser/My\ Documents/My\ Games/Skyrim\ Special\ Edition -p:$HOME/.steam/steam/steamapps/compatdata/489830/pfx/drive_c/users/steamuser/AppData/Local/Skyrim\ Special\ Edition/Plugins.txt
 
-# If the "overwrite" mod is an empty folder, delete it.
-rmdir --ignore-fail-on-non-empty ~/.local/share/ammo/Skyrim\ Special\ Edition/mods/overwrite
+# If the "dyndolod_output" mod is an empty folder, delete it.
+rmdir --ignore-fail-on-non-empty ~/.local/share/ammo/Skyrim\ Special\ Edition/mods/dyndolod_output
 ```
 - Make it executable with `sudo chmod +x /usr/local/bin/dyndolod`.
 - You can now launch `dyndolod` from a bash shell.
@@ -96,14 +98,14 @@ rmdir --ignore-fail-on-non-empty ~/.local/share/ammo/Skyrim\ Special\ Edition/mo
 ```
 #!/bin/bash
 
-# Create a mod folder called "overwrite"
-mkdir -p $HOME/.local/share/ammo/Skyrim\ Special\ Edition/mods/overwrite
+# Create a mod folder called "texgen_output"
+mkdir -p $HOME/.local/share/ammo/Skyrim\ Special\ Edition/mods/texgen_output
 
 # Launch texgen set to output to the "overwrite" mod
-protontricks-launch --appid 489830 $HOME/.local/share/ammo/Skyrim\ Special\ Edition/tools/dyndolod/TexGenx64.exe -SSE -o:$HOME/.local/share/ammo/Skyrim\ Special\ Edition/mods/overwrite -I:$HOME/.steam/steam/steamapps/compatdata/489830/pfx/drive_c/users/steamuser/Documents/My\ Games/Skyrim\ Special\ Edition/Skyrim.ini -p:$HOME/.steam/steam/steamapps/compatdata/489830/pfx/drive_c/users/steamuser/AppData/Local/Skyrim\ Special\ Edition/Plugins.txt
+protontricks-launch --appid 489830 $HOME/.local/share/ammo/Skyrim\ Special\ Edition/tools/dyndolod/TexGenx64.exe -SSE -o:$HOME/.local/share/ammo/Skyrim\ Special\ Edition/mods/texgen_output -I:$HOME/.steam/steam/steamapps/compatdata/489830/pfx/drive_c/users/steamuser/Documents/My\ Games/Skyrim\ Special\ Edition/Skyrim.ini -p:$HOME/.steam/steam/steamapps/compatdata/489830/pfx/drive_c/users/steamuser/AppData/Local/Skyrim\ Special\ Edition/Plugins.txt
 
-# If the "overwrite" mod is an empty folder, delete it.
-rmdir --ignore-fail-on-non-empty ~/.local/share/ammo/Skyrim\ Special\ Edition/mods/overwrite
+# If the "texgen_output" mod is an empty folder, delete it.
+rmdir --ignore-fail-on-non-empty ~/.local/share/ammo/Skyrim\ Special\ Edition/mods/texgen_output
 ```
 - Make it executable with `sudo chmod +x /usr/local/bin/texgen`.
 - Launch `texgen` from a bash shell.
