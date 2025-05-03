@@ -52,7 +52,6 @@ Tools like xedit can simply set their output folder to
 # Contributing
 
 Fork the repository, make and commit changes on your local fork, then open a PR.
-Please format changes with ruff or black.
 
 ## Testing
 
@@ -74,12 +73,16 @@ It may be useful in your iterations to automate UI input before you've written
 tests. I find the easiest way to do this is with this sort of strategy:
 
 ```sh
-(echo "command1 arg1"; echo "command2 arg1") | ammo
+./ammo-test-shell --beth << END
+install 0
+activate_mod 0
+activate_plugin 0
+END
 ```
 
 If you need to recreate a complex set of initial steps then supply manual input,
 you can use input redirection:
 
 ```sh
-(echo "instruction1"; echo "instruction2"; cat <&0) | ammo
+(echo "instruction1"; echo "instruction2"; cat <&0) | ./ammo-test-shell --beth
 ```
