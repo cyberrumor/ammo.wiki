@@ -51,23 +51,59 @@ Tools like xedit can simply set their output folder to
 
 # Contributing
 
-Fork the repository, make and commit changes on your local fork, then open a PR.
+To contribute to ammo, fork the repository, clone your fork, make changes on that local repo,
+then open a PR to my main branch. Ammo uses pre-commit hooks and automated tests which require
+extra setup to perform locally.
+
+## Pre-Commit Hooks
+
+Before making your first commit, you need to ensure the `ruff` linter/formatter is
+installed and available in your PATH, as well as the `pre-commit` executable. Both
+of these should be available from your official repositories.
+
+Then, run this command once from the base directory of the ammo repo to enable the pre-commit hooks:
+
+```sh
+pre-commit install
+```
 
 ## Testing
 
-To test ammo, create and activate a python virtual environment, install requirements,
-then install ammo. Use pytest to execute tests.
+The tests are designed to be run from a local .venv instead of from the ammo instance installed with pipx.
+The basic steps are to create and activate a python virtual environment, install requirements, then install ammo.
+Use pytest to execute tests.
 
+E.g.,
 ```
+# navigate to cloned ammo repository
 cd /path/to/ammo
-python3 -m venv .venv
+
+# Create a virtual environment. You only need to do this once, or when
+# changing python versions, or if you deleted your .venv folder.
+# `virtualenv -p <PYTHON_VERSION> .venv`
+# Use the PYTHON_VERSION that the README lists as the minimum required.
+# This command might look like:
+virtualenv -p 312 .venv
+
+# Activate the venv. You'll need to do this for every new terminal session.
 . .venv/bin/activate
+
+# Install requirements. This is basically just going to be setuptools so we can
+# build packages locally, and pytest so we get a pytest instance that lives
+# inside the venv. This part is important because calling pytest external from
+# the venv when a venv is active produces very unexpected behavior.
 pip3 install -r requirements.txt
-pip3 install .
+
+# Install ammo itself. This only works from the base directory of the repository.
+# You'll repeat this step between every code change.
+pip3 install . --force-reinstall
+
+# Run the tests. If they're behaving unexpectedly, double check that you remembered
+# to reinstall ammo first!
 pytest tests/
 ```
 
-## Tips and Tricks
+## Troubleshooting
 
 It may be useful in your iterations to automate UI input before you've written
 tests. I find the easiest way to do this is with this sort of strategy:
