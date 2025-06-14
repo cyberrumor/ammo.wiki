@@ -108,6 +108,6 @@ rmdir --ignore-fail-on-non-empty ~/.local/share/ammo/Skyrim\ Special\ Edition/mo
 ```
 - Make it executable with `sudo chmod +x /usr/local/bin/dyndolod`.
 - You can now launch `dyndolod` from a bash shell.
-- DynDOLOD requires proton version 9 or greater or it will error when trying to call texgen.exe.
+- DynDOLOD requires proton version 10 or greater or it will error when trying to call texgen and/or lodgen.
 - DynDOLOD crashes unless you use dxt5 compression when you run texgen.
 - DynDOLOD requires that the Linux host has dotnet and dotnet framework installed. Get these from your package manager.
