@@ -129,20 +129,22 @@ We can use the `move` command to arrange both mods and plugins. Let's sort our m
 Move mods around with `move mod <index> <new_index>`. E.g., `move mod 5 3` to move whatever mod is at index 5 to index 3. Continue to do this until your mod load order looks like this:
 
 ```
-[0]  skse
-[1]  Address_Library_for_SKSE_Plugins
-[2]  SSE_Engine_Fixes_AIO
-[3]  powerofthrees_Tweaks
-[4]  Base_Object_Swapper
-[5]  Community_Shaders
-[6]  CS_Wetness_Effects
-[7]  CS_Light_Limit_Fix
-[8]  Light_Placer
-[9]  LPO_Config_based_Lighting
-[10] Window_Shadows_Ultimate
-[11] SkyPatcher
-[12] Dynamic_Interior_Ambient_Lighting
-[13] Standard_Lighting_Templates
+ index | Active | Mod name
+-------|--------|------------
+[0]     [True]   skse
+[1]     [True]   Address_Library_for_SKSE_Plugins
+[2]     [True]   SSE_Engine_Fixes_AIO
+[3]     [True]   powerofthrees_Tweaks
+[4]     [True]   Base_Object_Swapper
+[5]     [True]   Community_Shaders
+[6]     [True]   CS_Wetness_Effects
+[7]     [True]   CS_Light_Limit_Fix
+[8]     [True]   Light_Placer
+[9]     [True]   LPO_Config_based_Lighting
+[10]    [True]   Window_Shadows_Ultimate
+[11]    [True]   SkyPatcher
+[12]    [True]   Dynamic_Interior_Ambient_Lighting
+[13]    [True]   Standard_Lighting_Templates
 ```
 
 You'll notice that your plugin order didn't change this whole time. There's some restrictions by the game that ensures .esm and .esl plugins always load before .esp plugins, but besides this, you'll generally want your plugins to load in the same order as your mods.
