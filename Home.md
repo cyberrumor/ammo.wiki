@@ -5,7 +5,7 @@ This guide introduces the modding workflow of Ammo through a tutorial for Skyrim
 By the end of this guide, you will:
 - Be able to click "Play" in Steam to launch SKSE.
 - Have a working Community Shaders setup with a few additional shaders.
-- Have overhauled lights.
+- Have next-gen lighting in-game.
 - Know how to use external modding tools like xEdit and DynDOLOD.
 - Feel like a hacker as you install your favorite mods in bulk.
 
@@ -48,6 +48,7 @@ Download the following mod archives to your _downloads folder_:
 - [Community Shaders](https://www.nexusmods.com/skyrimspecialedition/mods/86492)
 - [CS Light Limit Fix](https://www.nexusmods.com/skyrimspecialedition/mods/99548)
 - [CS Wetness Effects](https://www.nexusmods.com/skyrimspecialedition/mods/112739)
+- [CS Inverse Square Lighting](https://www.nexusmods.com/skyrimspecialedition/mods/153542)
 - [LPO - Config-based Lighting](https://www.nexusmods.com/skyrimspecialedition/mods/136870)
 - [Standard Lighting Templates](https://www.nexusmods.com/skyrimspecialedition/mods/66943)
 - [SkyPatcher](https://www.nexusmods.com/skyrimspecialedition/mods/106659)
@@ -140,12 +141,13 @@ Move mods around with `move mod <index> <new_index>`. E.g., `move mod 5 3` to mo
 [5]     [True]   Community_Shaders
 [6]     [True]   CS_Wetness_Effects
 [7]     [True]   CS_Light_Limit_Fix
-[8]     [True]   Light_Placer
-[9]     [True]   LPO_Config_based_Lighting
-[10]    [True]   Window_Shadows_Ultimate
-[11]    [True]   SkyPatcher
-[12]    [True]   Dynamic_Interior_Ambient_Lighting
-[13]    [True]   Standard_Lighting_Templates
+[8]     [True]   CS_Inverse_Square_Lighting
+[9]     [True]   Light_Placer
+[10]    [True]   LPO_Config_based_Lighting
+[11]    [True]   Window_Shadows_Ultimate
+[12]    [True]   SkyPatcher
+[13]    [True]   Dynamic_Interior_Ambient_Lighting
+[14]    [True]   Standard_Lighting_Templates
 ```
 
 You'll notice that your plugin order didn't change this whole time. There's some restrictions by the game that ensures .esm and .esl plugins always load before .esp plugins, but besides this, you'll generally want your plugins to load in the same order as your mods.
