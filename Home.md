@@ -56,7 +56,7 @@ Download the following mod archives to your _downloads folder_:
 
 ## Install and Configure SKSE
 
-When you launched Ammo in your terminal, you would have landed in an interactive shell. I'll just call this interactive shell Ammo from now on.
+When you launched `ammo` in your terminal, you would have landed in an interactive shell. I'll just call this interactive shell Ammo from now on.
 
 Within Ammo, type `refresh`. This command abandons pending changes and reloads data from disk. We don't have any pending changes yet, but it should get your downloaded archives to show up. Find the SKSE mod archive, and take note of the number to the left of it. This number is the selector that Ammo's commands will use for the SKSE mod archive.
 
