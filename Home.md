@@ -179,6 +179,14 @@ If you want to uninstall any or all of these mods so you can build your own cust
 - `commit`
 - `delete mod all`
 
+## Troubleshooting
+
+If you get a warning like `Skipped overwriting an unmanaged file`, it's because a file that Ammo expected to be able to install (because it came from a mod that's been installed with Ammo) already exists in the game directory. This is usually caused by external tools like xEdit writing files directly to the data directory. Depending on the cause, you can resolve this in a few different ways.
+
+If you didn't expect the file to exist in the game directory, you can simply delete that file from your game directory.
+
+If you expected that file to exist, but you want to manage it with ammo to remove the warning, you'll need to move that file into a mod folder under `~/.local/share/ammo/Skyrim Special Edition/mods/my_arbitrary_mod_name/`. Then refresh ammo and commit.
+
 ## External Tools
 
 From Ammo, type in `tools` to enter the tools manager. This works much the same as the mod manager, but tools will be installed outside of your game folder (which is a behavior that some tools, like DynDOLOD, require). Tools are associated with specific games, so if you're managing multiple games that require the same tool, that tool will need to be installed and configured once per game.
