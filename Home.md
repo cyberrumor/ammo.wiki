@@ -11,13 +11,13 @@ By the end of this guide, you will:
 
 If you already know how to use Ammo but you're thirsty for more information, see [https://deepwiki.com/cyberrumor/ammo/](https://deepwiki.com/cyberrumor/ammo/).
 
-## Prerequisites
+## Guide Prerequisites
 
 - A fresh installation of Skyrim SE through Steam (you have no manually installed mods and haven't used other mod organizers).
 - Ammo is installed through pipx as per the instructions in the README.
 - Vanilla Skyrim SE has been launched at least once through Steam (to create the initial ini files and necessary registry entries).
 
-## Common Dependencies
+## Common Mod Dependencies
 
 Many modern mods require d3dcompiler_47.dll and Microsoft Visual Code Redistributable. These aren't mods, but they need to be installed in the game's proton prefix. We can install and use protontricks to manage these types of dependencies. If you ever switch proton versions or delete your prefix, anything installed with protontricks will need to be reinstalled.
 
