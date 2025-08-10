@@ -78,7 +78,7 @@ This launch option works by taking Steam's default launch command and replacing 
 
 Launch Skyrim SE by clicking Steam's Play button. Once you're on the main menu, pop Skyrim's console with `~`, type `coc bleakfallsbarrow`, and confirm you successfully load into the game.
 
-When you're modding, it's a good idea to make a smaller number of changes between each time you test rather than a large number of changes. This is because you will inevitably break your game, and if you've only made one change for example, you'll know exactly what broke it, and therefore how to fix it.
+When you're modding, it's a good idea to make a smaller number of changes between each time you test rather than a large number of changes. This is because you will inevitably break your game, and if you've only made one change for example, you'll know exactly what broke it, and therefore how to fix it. For the sake of brevity, this guide is going to blatantly violate that advice.
 
 Quit Skyrim SE.
 
