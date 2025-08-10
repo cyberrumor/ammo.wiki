@@ -4,8 +4,9 @@ This guide introduces the modding workflow of Ammo through a tutorial for Skyrim
 
 By the end of this guide, you will:
 - Be able to click "Play" in Steam to launch SKSE.
-- Have a working Community Shaders setup with a few additional shaders.
-- Have next-gen lighting in-game.
+- Have beautiful next-gen lighting with no missing lights and no fake lights.
+- Have realistic wetness effects in rainy weather.
+- Have an unlocked framerate.
 - Know how to use external modding tools like xEdit and DynDOLOD.
 - Feel like a hacker as you install your favorite mods in bulk.
 
@@ -42,6 +43,7 @@ Download the following mod archives to your _downloads folder_:
 - [skse](https://skse.silverlock.org/)
 - [Address Library for SKSE Plugins](https://www.nexusmods.com/skyrimspecialedition/mods/32444)
 - [SSE Engine Fixes AIO](https://www.nexusmods.com/skyrimspecialedition/mods/17230)
+- [SSE Display Tweaks](https://www.nexusmods.com/skyrimspecialedition/mods/34705)
 - [powerofthree's Tweaks](https://www.nexusmods.com/skyrimspecialedition/mods/51073)
 - [Base Object Swapper](https://www.nexusmods.com/skyrimspecialedition/mods/60805)
 - [Light Placer](https://www.nexusmods.com/skyrimspecialedition/mods/127557)
@@ -136,18 +138,19 @@ Move mods around with `move mod <index> <new_index>`. E.g., `move mod 5 3` to mo
 [0]     [True]   skse
 [1]     [True]   Address_Library_for_SKSE_Plugins
 [2]     [True]   SSE_Engine_Fixes_AIO
-[3]     [True]   powerofthrees_Tweaks
-[4]     [True]   Base_Object_Swapper
-[5]     [True]   Community_Shaders
-[6]     [True]   CS_Wetness_Effects
-[7]     [True]   CS_Light_Limit_Fix
-[8]     [True]   CS_Inverse_Square_Lighting
-[9]     [True]   Light_Placer
-[10]    [True]   LPO_Config_based_Lighting
-[11]    [True]   Window_Shadows_Ultimate
-[12]    [True]   SkyPatcher
-[13]    [True]   Dynamic_Interior_Ambient_Lighting
-[14]    [True]   Standard_Lighting_Templates
+[3]     [True]   SSE_Display_Tweaks
+[4]     [True]   powerofthrees_Tweaks
+[5]     [True]   Base_Object_Swapper
+[6]     [True]   Community_Shaders
+[7]     [True]   CS_Wetness_Effects
+[8]     [True]   CS_Light_Limit_Fix
+[9]     [True]   CS_Inverse_Square_Lighting
+[10]    [True]   Light_Placer
+[11]    [True]   LPO_Config_based_Lighting
+[12]    [True]   Window_Shadows_Ultimate
+[13]    [True]   SkyPatcher
+[14]    [True]   Dynamic_Interior_Ambient_Lighting
+[15]    [True]   Standard_Lighting_Templates
 ```
 
 You'll notice that your plugin order didn't change this whole time. There's some restrictions by the game that ensures .esm and .esl plugins always load before .esp plugins, but besides this, you'll generally want your plugins to load in the same order as your mods.
