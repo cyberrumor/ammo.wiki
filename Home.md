@@ -1,6 +1,6 @@
 # Ammo User Guide
 
-This guide introduces the modding workflow of Ammo through a tutorial for Skyrim SE, but the concepts are applicable to any supported game. This guide is for people who haven't used Ammo before, but assumes prior experience with modding and with tools MO2 or Vortex.
+This guide introduces the modding workflow of Ammo through a tutorial for Skyrim SE, but the concepts are applicable to any supported game. This guide is for people who haven't used Ammo before, but assumes prior experience with modding and with tools like MO2 or Vortex.
 
 By the end of this guide, you will:
 - Be able to click "Play" in Steam to launch SKSE.
