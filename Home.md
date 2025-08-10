@@ -179,7 +179,7 @@ If you want to uninstall any or all of these mods so you can build your own cust
 - `commit`
 - `delete mod all`
 
-## Troubleshooting
+## Skipped overwriting an unmanaged file
 
 If you get a warning like `Skipped overwriting an unmanaged file`, it's because a file that Ammo expected to be able to install (because it came from a mod that's been installed with Ammo) already exists in the game directory. This is usually caused by external tools like xEdit writing files directly to the data directory. Depending on the cause, you can resolve this in a few different ways.
 
