@@ -31,7 +31,7 @@ The `489830` number is Steam's App ID for Skyrim SE. If you ever need an App ID,
 - Install d3dcompiler_47.dll via protontricks: `protontricks 489830 d3dcompiler_47`.
 - Download [vc_redist.x64.exe](https://aka.ms/vs/17/release/vc_redist.x64.exe).
 - Execute vc_redist.x64.exe with `protontricks-launch --appid 489830 ~/Downloads/VC_redist.x64.exe`.
-- Install dotnet and dotnet framework from your distro's official package manager.
+- Install dotnet and dotnet framework from your distro's official package manager. E.g., in Arch, `sudo pacman -S dotnet-runtime dotnet-sdk dotnet-host`.
 
 ## Download Mod Archives
 
