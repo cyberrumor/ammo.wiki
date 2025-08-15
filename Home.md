@@ -55,6 +55,7 @@ Download the following mod archives to your _downloads folder_:
 - [Standard Lighting Templates](https://www.nexusmods.com/skyrimspecialedition/mods/66943)
 - [SkyPatcher](https://www.nexusmods.com/skyrimspecialedition/mods/106659)
 - [Window Shadows Ultimate](https://www.nexusmods.com/skyrimspecialedition/mods/150494)
+- [Dust by FrankBlack aka Dust Not CLouds](https://www.nexusmods.com/skyrimspecialedition/mods/133368)
 - [Dynamic Interior Ambient Lighting](https://www.nexusmods.com/skyrimspecialedition/mods/149920)
 
 
