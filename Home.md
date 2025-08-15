@@ -148,10 +148,11 @@ Move mods around with `move mod <index> <new_index>`. E.g., `move mod 5 3` to mo
 [9]     [True]   CS_Inverse_Square_Lighting
 [10]    [True]   Light_Placer
 [11]    [True]   LPO_Config_based_Lighting
-[12]    [True]   Window_Shadows_Ultimate
-[13]    [True]   SkyPatcher
-[14]    [True]   Dynamic_Interior_Ambient_Lighting
-[15]    [True]   Standard_Lighting_Templates
+[12]    [True]   Slightly_Better_Dust
+[13]    [True]   Window_Shadows_Ultimate
+[14]    [True]   SkyPatcher
+[15]    [True]   Dynamic_Interior_Ambient_Lighting
+[16]    [True]   Standard_Lighting_Templates
 ```
 
 You'll notice that your plugin order didn't change this whole time. There's some restrictions by the game that ensures .esm and .esl plugins always load before .esp plugins, but besides this, you'll generally want your plugins to load in the same order as your mods.
