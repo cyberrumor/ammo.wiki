@@ -20,7 +20,7 @@ If you already know how to use Ammo but you're thirsty for more information, see
 
 ## Common Mod Dependencies
 
-Many modern mods require d3dcompiler_47.dll and Microsoft Visual Code Redistributable. These aren't mods, but they need to be installed in the game's proton prefix. We can install and use protontricks to manage these types of dependencies. If you ever switch proton versions or delete your prefix, anything installed with protontricks will need to be reinstalled.
+Many modern mods require d3dcompiler_47.dll and Microsoft Visual Code Redistributable. These aren't mods, but they need to be installed in the game's proton prefix. We can install and use protontricks to manage these types of dependencies. If you ever switch proton versions or delete your prefix, anything installed with protontricks will need to be reinstalled. Dotnet is also commonly required. Dotnet versions need to be installed on your host as well as within your wine prefix.
 
 Notice the URL for Skyrim SE in the Steam store:
 - [https://store.steampowered.com/app/489830/The_Elder_Scrolls_V_Skyrim_Special_Edition/](https://store.steampowered.com/app/489830/The_Elder_Scrolls_V_Skyrim_Special_Edition/)
@@ -31,7 +31,8 @@ The `489830` number is Steam's App ID for Skyrim SE. If you ever need an App ID,
 - Install d3dcompiler_47.dll via protontricks: `protontricks 489830 d3dcompiler_47`.
 - Download [vc_redist.x64.exe](https://aka.ms/vs/17/release/vc_redist.x64.exe).
 - Execute vc_redist.x64.exe with `protontricks-launch --appid 489830 ~/Downloads/VC_redist.x64.exe`.
-- Install dotnet and dotnet framework from your distro's official package manager. E.g., in Arch, `sudo pacman -S dotnet-runtime dotnet-sdk dotnet-host`.
+- Install all the dotnet packages from your distro's official package manager for each version of dotnet that you need across all your tools. This is typically going to be at least 8.0 and 9.0. E.g., in Arch, `sudo pacman -S dotnet-host dotnet-runtime dotnet-runtime-8.0 dotnet-sdk dotnet-sdk-8.0 dotnet-targeting-pack dotnet-targeting-pack-8.0`
+- Install dotnet versions into your prefix with `protontricks 489830 dotnetdesktop8` and `protontricks 489830 dotnetdesktop9`.
 
 ## Download Mod Archives
 
@@ -277,14 +278,8 @@ protontricks-launch --appid 489830 $HOME/.local/share/ammo/Skyrim\ Special\ Edit
 # If the "pgpatcher_output" mod is an empty folder, delete it.
 rmdir --ignore-fail-on-non-empty ~/.local/share/ammo/Skyrim\ Special\ Edition/mods/pgpatcher_output
 ```
-
-You'll need to install dotnet8 on your host as well as within your Proton prefix before this tool will work.
-
-```
-protontricks --appid 489830 dotnet8 # or something like that
-```
-
-You might need to manually point the wizard at `~/.local/share/ammo/Skyrim\ Special\ Edition/mods/pgpatcher_output`, and run it without the option to zip output.
+- Make it executable with `sudo chmod +x /usr/local/bin/pgpatcher`
+- You might need to manually point the wizard at `~/.local/share/ammo/Skyrim\ Special\ Edition/mods/pgpatcher_output`, and run it without the option to zip output.
 
 ### TexGen
 - Create a file `/usr/local/bin/texgen` with the following contents:
