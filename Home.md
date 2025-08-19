@@ -263,6 +263,29 @@ protontricks-launch --appid 489830 $HOME/.local/share/ammo/Skyrim\ Special\ Edit
 - Make it executable with `sudo chmod +x /usr/local/bin/nifskope`.
 - Launch `nifskope` from a bash shell.
 
+### PGPatcher
+- Create a file `/usr/local/bin/pgpatcher` with the following contents:
+```
+#!/bin/bash
+
+# Create a mod folder called "pgpatcher_output"
+mkdir -p $HOME/.local/share/ammo/Skyrim\ Special\ Edition/mods/pgpatcher_output
+
+# Launch pgpatcher
+protontricks-launch --appid 489830 $HOME/.local/share/ammo/Skyrim\ Special\ Edition/tools/pgpatcher/PGPatcher.exe
+
+# If the "pgpatcher_output" mod is an empty folder, delete it.
+rmdir --ignore-fail-on-non-empty ~/.local/share/ammo/Skyrim\ Special\ Edition/mods/pgpatcher_output
+```
+
+You'll need to install dotnet8 on your host as well as within your Proton prefix before this tool will work.
+
+```
+protontricks --appid 489830 dotnet8 # or something like that
+```
+
+You might need to manually point the wizard at `~/.local/share/ammo/Skyrim\ Special\ Edition/mods/pgpatcher_output`, and run it without the option to zip output.
+
 ### TexGen
 - Create a file `/usr/local/bin/texgen` with the following contents:
 ```
