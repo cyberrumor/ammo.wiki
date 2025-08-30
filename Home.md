@@ -20,7 +20,7 @@ If you already know how to use Ammo but you're thirsty for more information, see
 
 ## Common Mod Dependencies
 
-Many modern mods require d3dcompiler_47.dll and Microsoft Visual Code Redistributable. These aren't mods, but they need to be installed in the game's proton prefix. We can install and use protontricks to manage these types of dependencies. If you ever switch proton versions or delete your prefix, anything installed with protontricks will need to be reinstalled. Dotnet is also commonly required. Dotnet versions need to be installed on your host as well as within your wine prefix.
+Many modern mods require d3dcompiler_47.dll and Microsoft Visual Code Redistributable. These aren't mods, but they need to be installed in the game's proton prefix. We can install and use protontricks to manage these types of dependencies. If you ever switch proton versions or delete your prefix, anything installed with protontricks will need to be reinstalled. Dotnet is also commonly required. Dotnet versions need to be installed on your host as well as within your proton prefix.
 
 Notice the URL for Skyrim SE in the Steam store:
 - [https://store.steampowered.com/app/489830/The_Elder_Scrolls_V_Skyrim_Special_Edition/](https://store.steampowered.com/app/489830/The_Elder_Scrolls_V_Skyrim_Special_Edition/)
@@ -252,7 +252,7 @@ rmdir --ignore-fail-on-non-empty ~/.local/share/ammo/Skyrim\ Special\ Edition/mo
 ```
 - Make it executable with `sudo chmod +x /usr/local/bin/sselodgen`.
 - Launch `sselodgen` from a bash shell.
-- If you get errors about not being able to create a file, manually `mkdir` the path leading up to that file within your game's wine prefix.
+- If you get errors about not being able to create a file, manually `mkdir` the path leading up to that file within your game's proton prefix.
 
 ### Nifskope
 - Install Nifskope with ammo then rename the tool to `nifskope`.
