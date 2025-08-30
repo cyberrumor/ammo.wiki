@@ -116,7 +116,7 @@ Execute `commit` to write pending changes to disk.
 
 For each mod that wasn't activated, execute `configure <index>`, replacing `<index>` with whatever number is associated with that mod.
 
-This will bring up the fomod installation wizard. Here, you can simply type the number associated with a particular option to toggle that option. E.g., `1`. Once the desired options are selected, you can execute `n` to go to the next page. If there's no more pages left, the wizard will automatically exit and write your selections to the disk.
+This will bring up the fomod configuration wizard. Here, you can simply type the number associated with a particular option to toggle that option. E.g., `1`. Once the desired options are selected, you can execute `n` to go to the next page. If there's no more pages left, the wizard will automatically exit and write your selections to the disk.
 
 For LPO, make sure to select the `Eternal Flames` option, as we'll be using it to confirm that BOS and Light Placer are both working. Also make sure you select the option to whitelist Window Shadows Ultimate.
 
