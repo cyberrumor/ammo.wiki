@@ -25,7 +25,7 @@ Many modern mods require d3dcompiler_47.dll and Microsoft Visual Code Redistribu
 Notice the URL for Skyrim SE in the Steam store:
 - [https://store.steampowered.com/app/489830/The_Elder_Scrolls_V_Skyrim_Special_Edition/](https://store.steampowered.com/app/489830/The_Elder_Scrolls_V_Skyrim_Special_Edition/)
 
-The `489830` number is Steam's App ID for Skyrim SE. If you ever need an App ID, find it from the game's page in the Steam store.
+The `489830` number is Steam's App ID for Skyrim SE. If you ever need an App ID, find it from the game's page in the Steam store. Alternatively, you can use `protontricks -s "Skyrim Special Edition"`.
 
 - Install protontricks via pipx: `pipx install protontricks`.
 - Install d3dcompiler_47.dll via protontricks: `protontricks 489830 d3dcompiler_47`.
