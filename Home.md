@@ -47,6 +47,7 @@ Download the following mod archives to your _downloads folder_:
 - [SSE Display Tweaks](https://www.nexusmods.com/skyrimspecialedition/mods/34705)
 - [powerofthree's Tweaks](https://www.nexusmods.com/skyrimspecialedition/mods/51073)
 - [Base Object Swapper](https://www.nexusmods.com/skyrimspecialedition/mods/60805)
+- [Xemi Utility](https://www.nexusmods.com/skyrimspecialedition/mods/159084)
 - [Light Placer](https://www.nexusmods.com/skyrimspecialedition/mods/127557)
 - [Community Shaders](https://www.nexusmods.com/skyrimspecialedition/mods/86492)
 - [CS Light Limit Fix](https://www.nexusmods.com/skyrimspecialedition/mods/99548)
@@ -56,7 +57,6 @@ Download the following mod archives to your _downloads folder_:
 - [Standard Lighting Templates](https://www.nexusmods.com/skyrimspecialedition/mods/66943)
 - [SkyPatcher](https://www.nexusmods.com/skyrimspecialedition/mods/106659)
 - [Window Shadows Ultimate](https://www.nexusmods.com/skyrimspecialedition/mods/150494)
-- [Dust by FrankBlack aka Dust Not CLouds](https://www.nexusmods.com/skyrimspecialedition/mods/133368)
 - [Dynamic Interior Ambient Lighting](https://www.nexusmods.com/skyrimspecialedition/mods/149920)
 
 
@@ -143,13 +143,13 @@ Move mods around with `move mod <index> <new_index>`. E.g., `move mod 5 3` to mo
 [3]     [True]   SSE_Display_Tweaks
 [4]     [True]   powerofthrees_Tweaks
 [5]     [True]   Base_Object_Swapper
-[6]     [True]   Community_Shaders
-[7]     [True]   CS_Wetness_Effects
-[8]     [True]   CS_Light_Limit_Fix
-[9]     [True]   CS_Inverse_Square_Lighting
-[10]    [True]   Light_Placer
-[11]    [True]   LPO_Config_based_Lighting
-[12]    [True]   Slightly_Better_Dust
+[6]     [True]   Xemi_Utility
+[7]     [True]   Community_Shaders
+[8]     [True]   CS_Wetness_Effects
+[9]     [True]   CS_Light_Limit_Fix
+[10]    [True]   CS_Inverse_Square_Lighting
+[11]    [True]   Light_Placer
+[12]    [True]   LPO_Config_based_Lighting
 [13]    [True]   Window_Shadows_Ultimate
 [14]    [True]   SkyPatcher
 [15]    [True]   Dynamic_Interior_Ambient_Lighting
