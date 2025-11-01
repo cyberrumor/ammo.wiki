@@ -33,7 +33,9 @@ For system install of steam:
 - Download [vc_redist.x64.exe](https://aka.ms/vs/17/release/vc_redist.x64.exe).
 - Execute vc_redist.x64.exe with `protontricks-launch --appid 489830 ~/Downloads/VC_redist.x64.exe`.
 - Install all the dotnet packages from your distro's official package manager for each version of dotnet that you need across all your tools. This is typically going to be at least 8.0 and 9.0. E.g., in Arch, `sudo pacman -S dotnet-host dotnet-runtime dotnet-runtime-8.0 dotnet-sdk dotnet-sdk-8.0 dotnet-targeting-pack dotnet-targeting-pack-8.0`
-- Install dotnet versions into your prefix with `protontricks 489830 dotnetdesktop8` and `protontricks 489830 dotnetdesktop9`.
+- Install dotnet versions into your prefix with:
+    - `protontricks 489830 dotnetdesktop8`
+    - `protontricks 489830 dotnetdesktop9`
 
 For flatpak install of steam:
 - Install protontricks via flatpak: `flatpak install com.github.Matoking.protontricks`
@@ -63,7 +65,6 @@ Download the following mod archives to your _downloads folder_:
 - [Xemi Utility](https://www.nexusmods.com/skyrimspecialedition/mods/159084)
 - [Light Placer](https://www.nexusmods.com/skyrimspecialedition/mods/127557)
 - [Community Shaders](https://www.nexusmods.com/skyrimspecialedition/mods/86492)
-- [CS Light Limit Fix](https://www.nexusmods.com/skyrimspecialedition/mods/99548)
 - [CS Wetness Effects](https://www.nexusmods.com/skyrimspecialedition/mods/112739)
 - [CS Inverse Square Lighting](https://www.nexusmods.com/skyrimspecialedition/mods/153542)
 - [LPO - Config-based Lighting](https://www.nexusmods.com/skyrimspecialedition/mods/136870)
@@ -159,14 +160,13 @@ Move mods around with `move mod <index> <new_index>`. E.g., `move mod 5 3` to mo
 [6]     [True]   Xemi_Utility
 [7]     [True]   Community_Shaders
 [8]     [True]   CS_Wetness_Effects
-[9]     [True]   CS_Light_Limit_Fix
-[10]    [True]   CS_Inverse_Square_Lighting
-[11]    [True]   Light_Placer
-[12]    [True]   LPO_Config_based_Lighting
-[13]    [True]   Window_Shadows_Ultimate
-[14]    [True]   SkyPatcher
-[15]    [True]   Dynamic_Interior_Ambient_Lighting
-[16]    [True]   Standard_Lighting_Templates
+[9]     [True]   CS_Inverse_Square_Lighting
+[10]    [True]   Light_Placer
+[11]    [True]   LPO_Config_based_Lighting
+[12]    [True]   Window_Shadows_Ultimate
+[13]    [True]   SkyPatcher
+[14]    [True]   Dynamic_Interior_Ambient_Lighting
+[15]    [True]   Standard_Lighting_Templates
 ```
 
 You'll notice that your plugin order didn't change this whole time. There's some restrictions by the game that ensures .esm and .esl plugins always load before .esp plugins, but besides this, you'll generally want your plugins to load in the same order as your mods.
