@@ -48,6 +48,9 @@ For flatpak install of steam:
 - Install dotnet versions into your prefix with:
     - `flatpak run com.github.Matoking.protontricks 489830 dotnetdesktop8`
     - `flatpak run com.github.Matoking.protontricks 489830 dotnetdesktop9`
+- Install flatseal through Flatpak: `flatpak install com.github.tchx84.Flatseal`
+- Use flatseal to add `~/.local/share/ammo` to the list of "other files" that flatpak steam is allowed to access:
+    - `flatpak run com.github.com.tchx84.Flatseal`
 
 ## Download Mod Archives
 
