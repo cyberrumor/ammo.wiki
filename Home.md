@@ -27,12 +27,25 @@ Notice the URL for Skyrim SE in the Steam store:
 
 The `489830` number is Steam's App ID for Skyrim SE. If you ever need an App ID, find it from the game's page in the Steam store. Alternatively, you can use `protontricks -s "Skyrim Special Edition"`.
 
+For system install of steam:
 - Install protontricks via pipx: `pipx install protontricks`.
 - Install d3dcompiler_47.dll via protontricks: `protontricks 489830 d3dcompiler_47`.
 - Download [vc_redist.x64.exe](https://aka.ms/vs/17/release/vc_redist.x64.exe).
 - Execute vc_redist.x64.exe with `protontricks-launch --appid 489830 ~/Downloads/VC_redist.x64.exe`.
 - Install all the dotnet packages from your distro's official package manager for each version of dotnet that you need across all your tools. This is typically going to be at least 8.0 and 9.0. E.g., in Arch, `sudo pacman -S dotnet-host dotnet-runtime dotnet-runtime-8.0 dotnet-sdk dotnet-sdk-8.0 dotnet-targeting-pack dotnet-targeting-pack-8.0`
 - Install dotnet versions into your prefix with `protontricks 489830 dotnetdesktop8` and `protontricks 489830 dotnetdesktop9`.
+
+For flatpak install of steam:
+- Install protontricks via flatpak: `flatpak install com.github.Matoking.protontricks`
+- Install d3dcompiler_47.dll via protontricks: `flatpak run com.github.Matoking.protontricks 489830 d3dcompiler_47`.
+- Download [vc_redist.x64.exe](https://aka.ms/vs/17/release/vc_redist.x64.exe).
+- Execute vc_redist.x64.exe with `flatpak run com.github.Matoking.protontricks -c wine ~/Downloads/VC_redist.x64.exe 489830`
+- Install dotnet 8 and dotnet 9 through flatpak:
+    - `flatpak install org.freedesktop.Sdk.Extension.dotnet8`
+    - `flatpak install org.freedesktop.Sdk.Extension.dotnet9`
+- Install dotnet versions into your prefix with:
+    - `flatpak run com.github.Matoking.protontricks 489830 dotnetdesktop8`
+    - `flatpak run com.github.Matoking.protontricks 489830 dotnetdesktop9`
 
 ## Download Mod Archives
 
