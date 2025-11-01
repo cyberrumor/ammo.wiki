@@ -41,7 +41,7 @@ For flatpak install of steam:
 - Install protontricks via flatpak: `flatpak install com.github.Matoking.protontricks`
 - Install d3dcompiler_47.dll via protontricks: `flatpak run com.github.Matoking.protontricks 489830 d3dcompiler_47`.
 - Download [vc_redist.x64.exe](https://aka.ms/vs/17/release/vc_redist.x64.exe).
-- Execute vc_redist.x64.exe with `flatpak run com.github.Matoking.protontricks -c wine ~/Downloads/VC_redist.x64.exe 489830`
+- Execute vc_redist.x64.exe with `flatpak run com.github.Matoking.protontricks -c 'wine ~/Downloads/VC_redist.x64.exe' 489830`
 - Install dotnet 8 and dotnet 9 through flatpak:
     - `flatpak install org.freedesktop.Sdk.Extension.dotnet8`
     - `flatpak install org.freedesktop.Sdk.Extension.dotnet9`
