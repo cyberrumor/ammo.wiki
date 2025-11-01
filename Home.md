@@ -66,6 +66,7 @@ Download the following mod archives to your _downloads folder_:
 - [powerofthree's Tweaks](https://www.nexusmods.com/skyrimspecialedition/mods/51073)
 - [Base Object Swapper](https://www.nexusmods.com/skyrimspecialedition/mods/60805)
 - [Xemi Utility](https://www.nexusmods.com/skyrimspecialedition/mods/159084)
+- [Crash Logger SSE AE VR - PDB Support](https://www.nexusmods.com/skyrimspecialedition/mods/59818)
 - [Light Placer](https://www.nexusmods.com/skyrimspecialedition/mods/127557)
 - [Community Shaders](https://www.nexusmods.com/skyrimspecialedition/mods/86492)
 - [CS Wetness Effects](https://www.nexusmods.com/skyrimspecialedition/mods/112739)
@@ -161,15 +162,16 @@ Move mods around with `move mod <index> <new_index>`. E.g., `move mod 5 3` to mo
 [4]     [True]   powerofthrees_Tweaks
 [5]     [True]   Base_Object_Swapper
 [6]     [True]   Xemi_Utility
-[7]     [True]   Community_Shaders
-[8]     [True]   CS_Wetness_Effects
-[9]     [True]   CS_Inverse_Square_Lighting
-[10]    [True]   Light_Placer
-[11]    [True]   LPO_Config_based_Lighting
-[12]    [True]   Window_Shadows_Ultimate
-[13]    [True]   SkyPatcher
-[14]    [True]   Dynamic_Interior_Ambient_Lighting
-[15]    [True]   Standard_Lighting_Templates
+[7]     [True]   Crash_Logger_SSE_AE_VR_PDB_Support
+[8]     [True]   Community_Shaders
+[9]     [True]   CS_Wetness_Effects
+[10]    [True]   CS_Inverse_Square_Lighting
+[11]    [True]   Light_Placer
+[12]    [True]   LPO_Config_based_Lighting
+[13]    [True]   Window_Shadows_Ultimate
+[14]    [True]   SkyPatcher
+[15]    [True]   Dynamic_Interior_Ambient_Lighting
+[16]    [True]   Standard_Lighting_Templates
 ```
 
 You'll notice that your plugin order didn't change this whole time. There's some restrictions by the game that ensures .esm and .esl plugins always load before .esp plugins, but besides this, you'll generally want your plugins to load in the same order as your mods.
