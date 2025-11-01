@@ -76,6 +76,7 @@ Download the following mod archives to your _downloads folder_:
 - [SkyPatcher](https://www.nexusmods.com/skyrimspecialedition/mods/106659)
 - [Window Shadows Ultimate](https://www.nexusmods.com/skyrimspecialedition/mods/150494)
 - [Dynamic Interior Ambient Lighting](https://www.nexusmods.com/skyrimspecialedition/mods/149920)
+- [Skeleton Replacer HD - SE](https://www.nexusmods.com/skyrimspecialedition/mods/52845)
 
 
 ## Install and Configure SKSE
@@ -167,11 +168,12 @@ Move mods around with `move mod <index> <new_index>`. E.g., `move mod 5 3` to mo
 [9]     [True]   CS_Wetness_Effects
 [10]    [True]   CS_Inverse_Square_Lighting
 [11]    [True]   Light_Placer
-[12]    [True]   LPO_Config_based_Lighting
-[13]    [True]   Window_Shadows_Ultimate
-[14]    [True]   SkyPatcher
-[15]    [True]   Dynamic_Interior_Ambient_Lighting
-[16]    [True]   Standard_Lighting_Templates
+[12]    [True]   Skeleton_Replacer_HD_SE
+[13]    [True]   LPO_Config_based_Lighting
+[14]    [True]   Window_Shadows_Ultimate
+[15]    [True]   SkyPatcher
+[16]    [True]   Dynamic_Interior_Ambient_Lighting
+[17]    [True]   Standard_Lighting_Templates
 ```
 
 You'll notice that your plugin order didn't change this whole time. There's some restrictions by the game that ensures .esm and .esl plugins always load before .esp plugins, but besides this, you'll generally want your plugins to load in the same order as your mods.
