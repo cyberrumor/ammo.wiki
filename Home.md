@@ -237,6 +237,8 @@ mkdir -p $HOME/.local/share/ammo/Skyrim\ Special\ Edition/mods/overwrite
 # Launch sseedit set to output to the "overwrite" mod
 protontricks-launch --appid 489830 $HOME/.local/share/ammo/Skyrim\ Special\ Edition/tools/sseedit/SSEEdit.exe -sse -o:$HOME/.local/share/ammo/Skyrim\ Special\ Edition/mods/overwrite -I:$HOME/.steam/steam/steamapps/compatdata/489830/pfx/drive_c/users/steamuser/Documents/My\ Games/Skyrim\ Special\ Edition/Skyrim.ini -p:$HOME/.steam/steam/steamapps/compatdata/489830/pfx/drive_c/users/steamuser/AppData/Local/Skyrim\ Special\ Edition/Plugins.txt
 
+# If you're using flatpak installs for any of these, adjust your paths accordingly
+
 # If the "overwrite" mod is an empty folder, delete it.
 rmdir --ignore-fail-on-non-empty ~/.local/share/ammo/Skyrim\ Special\ Edition/mods/overwrite
 ```
