@@ -52,6 +52,7 @@ For flatpak install of steam:
 - `flatpak run com.github.com.tchx84.Flatseal`
     - Use flatseal to add `~/.local/share/ammo` to the list of "other files" that Steam is allowed to access.
     - If you've created symlinks under that directory, add the destination directories too. E.g., `~/git/my_mod`.
+    - Do the same thing for protontricks.
 
 ## Download Mod Archives
 
